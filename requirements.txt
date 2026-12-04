@@ -1,7 +1,8 @@
-streamlit>=1.40
+streamlit
 pandas
+numpy
+plotly
+wordcloud
+matplotlib
+matplotlib-venn
 openpyxl
-beautifulsoup4
-lxml
-playwright
-playwright-stealth
